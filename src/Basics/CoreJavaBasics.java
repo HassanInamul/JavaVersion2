@@ -4,7 +4,7 @@ public class CoreJavaBasics {
 
 	public static void main(String[] args) {
 		
-		//Variables
+		System.out.println("Variables");
 		
 		int x=10;
 		int y=20;
@@ -29,7 +29,7 @@ public class CoreJavaBasics {
 		
 		System.out.println(a+" "+s+" "+l+" "+f+" "+d+" "+c+" "+b);
 		
-		//Literals
+		System.out.println("Literals");
 		
 		int n = 0b101;
 		int h = 0x7e;
@@ -46,7 +46,7 @@ public class CoreJavaBasics {
 		ch++;
 		System.out.println(ch);
 		
-		//Type Conversion and Casting
+		System.out.println("Type Conversion and Casting");
 		
 		byte by = 127;
 		int num = 12;
@@ -67,7 +67,7 @@ public class CoreJavaBasics {
 		
 		//Operators
 		
-		// Arithmetic Operators
+		System.out.println("Arithmetic Operators");
 		
 		int num1 = 7;
 		int num2 = 5;
@@ -91,14 +91,33 @@ public class CoreJavaBasics {
 		int r3 = ++num1; //fetch first and Increment = 10 becomes 11
 		System.out.println(r3);
 		
+		System.out.println("Relational Operators True or False");
 		
+		//<,>,==,!=
 		
+		int a1 = 6;
+		int a2 = 5;
 		
-		//Non-Primitive
-		//
+		System.out.println(a1<a2);
+		System.out.println(a1>a2);
+		System.out.println(a1<=a2);
+		System.out.println(a1>=a2);
+		System.out.println(a1==a2);
+		System.out.println(a1!=a2);
 		
+		System.out.println("Logical Operators");
 		
-				
+		//AND &&   OR ||  NOT !
+		
+		//If both are true = && True || True 
+		//If 1 true and 1 false = && False || True
+		//If both are false = && False || False
+		
+		System.out.println(a1>a2 && a1<=a2); // if first is true still it checks second
+		System.out.println(a1>a2 || a1==a2); // if first itself true it will not check second
+		boolean not = true;
+		System.out.println(!not); // reverse the boolean
+		
 
 	}
 
