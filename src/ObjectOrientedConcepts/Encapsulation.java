@@ -2,6 +2,11 @@ package ObjectOrientedConcepts;
 
 //Encapsulation - Binding Variables with methods for setting and accessing
 
+class SamePackageSubclass{ //This is for AccessModifiers class
+	public int num = 10;
+	protected int num4=40;
+}
+
 class Human{
 	private String name; // Making it private so that no one outside this class directly access the variables
 	private int age; // private is used to restrict access of variables or methods
