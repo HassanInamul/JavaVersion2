@@ -1,4 +1,4 @@
-package ObjectOrientedConcepts;
+package Inheritance;
 
 public class CalculatorInherit {
 		public int add(int a,int b) {

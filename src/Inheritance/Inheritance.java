@@ -1,4 +1,4 @@
-package ObjectOrientedConcepts;
+package Inheritance;
 
 public class Inheritance {
 

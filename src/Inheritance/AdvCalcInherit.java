@@ -1,4 +1,4 @@
-package ObjectOrientedConcepts;
+package Inheritance;
 
 public class AdvCalcInherit extends CalculatorInherit{ //Inherits the features of CalculatorInherit class
 	public int mul(int a,int b) {
