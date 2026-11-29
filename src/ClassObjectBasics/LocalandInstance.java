@@ -4,7 +4,7 @@ package ClassObjectBasics;
 //Each method has its own stack
 //Object reference is also stored in stack memory as address
 
-//Instance or Class variables are stored in Heap memory which belongs to all objects
+//Instance or Class variables are stored in Heap memory which is defined for a class
 //Reference Variable or Objects are created in Heap Memory
 //The object will contain all the Instance variable of the class and functions or methods of that class
 
